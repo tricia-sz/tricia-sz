@@ -2,9 +2,9 @@
 <div align="center">
 
 <h1>Welcome! I'm Patrícia 💙</h1>
-<strong>Software Developer | Full Stack | Python | Applied AI</strong>
+<strong>Software Developer | Full Stack Development | JavaScript | Python</strong>
 <p>
-Developing web applications and backend solutions using modern technologies. Passionate about Python, API development, software engineering, and applying AI to solve real-world problems. Always learning and improving through hands-on projects.
+  Developing modern web applications with JavaScript and Python, combining frontend expertise with an expanding focus on backend engineering. Interested in software architecture, API development, database design, and building scalable, maintainable solutions. Continuously learning and exploring new technologies to solve real-world problems.
 </p>
 
 </div>
