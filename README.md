@@ -1,29 +1,43 @@
-# Welcome! I'm Patrícia 💙
 
-## 🌐 Portfólio: [tricia-sz.netlify.app](https://tricia-sz.netlify.app)
+<div align="center">
 
-## 📊 GitHub Stats
+<h1>Welcome! I'm Patrícia 💙</h1>
+<strong>Software Developer | Full Stack | Python | Applied AI</strong>
+<p>
+Developing web applications and backend solutions using modern technologies. Passionate about Python, API development, software engineering, and applying AI to solve real-world problems. Always learning and improving through hands-on projects.
+</p>
+
+</div>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5"/>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3"/>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg" width="40" height="40" alt="JavaScript"/>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg" width="40" height="40" alt="TypeScript"/>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" height="40" alt="React"/>
+   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js"/>
+</p>
+
+---
+<div align="center">
+<h4 align="center">📊 GitHub Stats</h4>
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=tricia-sz&show_icons=true&theme=transparent&text_color=778899&title_color=006AFF&ring_color=006AFF&rank_icon=github&icon_color=006AFF&custom_title=Trícia_Developer)](https://github.com/stats-organization/github-stats-extended)
 
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=tricia-sz&layout=compact&langs_count=10&theme=transparent)](https://github.com/stats-organization/github-stats-extended)
+<h4 align="center"> Connect with me</h4>
 
-## 💻 Technologies & Tools
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg" width="40" height="40" alt="JavaScript"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg" width="40" height="40" alt="TypeScript"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" height="40" alt="React"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
-</p>
-
-## 🌐 Connect with me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/patr%C3%ADcia-souza-261304177/">
+<p align="center">
+   <a href="https://www.linkedin.com/in/patr%C3%ADcia-souza-261304177/">
     <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+  </a>  <br/><br/>
+  🌐 <a href="https://tricia-sz.netlify.app">My Portfolio</a>
+
+ 
 </p>
