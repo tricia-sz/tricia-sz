@@ -4,7 +4,7 @@
 <h1>Welcome! I'm Patrícia 💙</h1>
 <strong>Software Developer | Full Stack Development | JavaScript | Python</strong>
 <p>
-  Developing modern web applications with JavaScript and Python, combining frontend expertise with an expanding focus on backend engineering. Interested in software architecture, API development, database design, and building scalable, maintainable solutions. Continuously learning and exploring new technologies to solve real-world problems.
+  Software developer focused on building web applications with JavaScript and Python. Experienced in frontend development, while expanding backend knowledge and studying software architecture, API development, and database design. Interested in applying best practices, learning new technologies, and building practical, well-structured software solutions.
 </p>
 
 </div>
