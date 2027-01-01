@@ -30,11 +30,9 @@
 </p>
 
 <div align="center">
-<!-- <h4 align="center">📊 GitHub Stats</h4>
-
-<!-- [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=tricia-sz&show_icons=true&theme=transparent&text_color=778899&title_color=006AFF&ring_color=006AFF&rank_icon=github&icon_color=006AFF&custom_title=Trícia_Developer)](https://github.com/stats-organization/github-stats-extended) -->
-
-<!-- [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=tricia-sz&layout=compact&langs_count=10&theme=transparent)](https://github.com/stats-organization/github-stats-extended) --> 
+  
+   [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=tricia-sz&show_icons=true&theme=transparent&text_color=778899&title_color=006AFF&ring_color=006AFF&rank_icon=github&icon_color=006AFF&custom_title=Trícia_Developer)](https://github.com/stats-organization/github-stats-extended)  [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=tricia-sz&layout=compact&langs_count=10&theme=transparent)](https://github.com/stats-organization/github-stats-extended) 
+</div>
 
 <h4 align="center"> Connect with me</h4>
 
